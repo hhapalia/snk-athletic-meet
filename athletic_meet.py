@@ -1,13 +1,13 @@
 import streamlit as st
 import pandas as pd
 
-st.set_page_config(page_title="SNK Athletic Meet 2024-25")
+st.set_page_config(page_title="SNK Athletic Meet 2026-27")
 
 # Load data from csv into DataFrame
-merged_df = pd.read_csv("combined_2425.csv")
+merged_df = pd.read_csv("data_26-27.csv")
 
 # Streamlit app
-st.title("Athletic Meet 2024-25")
+st.title("Athletic Meet 2026-27")
 st.header("Student Performance App")
 
 # Dropdowns with default selection as None
